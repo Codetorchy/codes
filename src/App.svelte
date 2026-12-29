@@ -5,7 +5,23 @@
 
 <main>
   <section class="signin-card" aria-labelledby="page-title">
-    <div class="brand-mark" aria-hidden="true">🔥</div>
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="flame-gradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+  </defs>
+  <path
+    fill="url(#flame-gradient)"
+    d="M12.4 2.2c.3 3.2-1.2 5.1-2.7 6.8C8.1 10.8 6 13 6 16a6 6 0 0 0 12 0c0-2.7-1.3-5.1-3.7-7.2.1 2.1-.5 3.1-1.4 4C13.4 8.5 12.1 5 12.4 2.2Z"
+  />
+  <path
+    fill="#ffd166"
+    d="M12 20a3 3 0 0 0 3-3c0-1.1-.5-2.2-1.8-3.1-.2 1.4-.9 2.2-1.8 2.8-.8-.8-1-1.8-.8-2.7-1.1 1-1.6 2-1.6 3A3 3 0 0 0 12 20Z"
+  />
+</svg>
+
     <h1 id="page-title">CodeTorchy Quizzes</h1>
     <p class="intro">Enter your game PIN to join the quiz.</p>
 
@@ -60,17 +76,7 @@
     text-align: center;
   }
 
-  .brand-mark {
-    margin-bottom: 12px;
-    background: linear-gradient(135deg, #e11d48 0%, #09090b 100%);
-    background-clip: text;
-    -webkit-background-clip: text;
-    color: transparent;
-    -webkit-text-fill-color: transparent;
-    font-size: 36px;
-    line-height: 1;
-  }
-
+  
   h1 {
     margin: 0;
     font-size: clamp(23px, 5vw, 28px);
