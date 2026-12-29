@@ -16,6 +16,7 @@
         name="gamePin"
         type="text"
         placeholder="Enter Game PIN"
+        inputmode="numeric"
         autocomplete="off"
       />
       <button class="signin-button" type="submit">
