@@ -35,7 +35,7 @@
         inputmode="numeric"
         autocomplete="off"
       />
-      <button class="signin-button" type="submit">
+      <button class="signin-button" onclick="window.location.href = '/quiz';" target="_blank" type="submit">
         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
           <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
           <circle cx="9" cy="7" r="4" />
